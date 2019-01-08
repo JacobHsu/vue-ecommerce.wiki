@@ -6,4 +6,4 @@ jacobhsu vueapi
 Notes
 === 
 `node_modules/bootstrap/_variables.scss` save as  `src/helpers/_variables.scss`  
-`npm install vue-router --save`  
+缺 <router-view/> 重新執行 `vue init webpack eshop` install vue-router
