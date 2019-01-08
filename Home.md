@@ -1,6 +1,6 @@
 Welcome to the vue-ecommerce wiki!
 
-jacobhsu vueapi
+jacobhsu vueapi  
 jacob.hsu.tw@gmail.com / vueapi
 
 Notes
