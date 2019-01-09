@@ -10,3 +10,6 @@ Notes
 
 import 'bootstrap'
 > npm install --save jquery popper.js
+
+$('#productModal').model('show');  
+> import $ from 'jquery';
