@@ -7,3 +7,6 @@ Notes
 === 
 `node_modules/bootstrap/_variables.scss` save as  `src/helpers/_variables.scss`  
 缺 `<router-view/>` 重新執行 `vue init webpack eshop` install vue-router
+
+import 'bootstrap'
+> npm install --save jquery popper.js
