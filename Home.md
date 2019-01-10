@@ -12,4 +12,7 @@ import 'bootstrap'
 > npm install --save jquery popper.js
 
 $('#productModal').model('show');  
-> import $ from 'jquery';
+> import $ from 'jquery';  
+
+Node Sass could not find a binding for your current environment: Windows 64-bit with Node.js 11.x  
+> npm rebuild node-sass  
