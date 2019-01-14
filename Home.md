@@ -16,3 +16,7 @@ $('#productModal').model('show');
 
 Node Sass could not find a binding for your current environment: Windows 64-bit with Node.js 11.x  
 > npm rebuild node-sass  
+
+
+local 刪除遠端 branch
+> git push origin :gh-pages
