@@ -20,3 +20,7 @@ Node Sass could not find a binding for your current environment: Windows 64-bit 
 
 local 刪除遠端 branch
 > git push origin :gh-pages
+
+
+VUE項目中eslint報錯： [Expected linebreaks to be 'LF' but found 'CRLF'](https://blog.csdn.net/weixin_42342975/article/details/81486373)
+> eslintrc.js中修改配置  在rules對象最後添加：  'linebreak-style': ["error", "windows"],
