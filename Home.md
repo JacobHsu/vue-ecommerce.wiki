@@ -24,3 +24,12 @@ local 刪除遠端 branch
 
 VUE項目中eslint報錯： [Expected linebreaks to be 'LF' but found 'CRLF'](https://blog.csdn.net/weixin_42342975/article/details/81486373)
 > eslintrc.js中修改配置  在rules對象最後添加：  'linebreak-style': ["error", "windows"],
+
+
+Updates were rejected because a pushed branch tip is behind its remote  
+
+> [Git push to gh-pages (Updates were rejected)](https://stackoverflow.com/questions/52087783/git-push-to-gh-pages-updates-were-rejected)
+```
+$ git push origin --delete gh-pages
+$ git subtree push --prefix dist origin gh-pages
+```
