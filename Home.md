@@ -33,3 +33,9 @@ Updates were rejected because a pushed branch tip is behind its remote
 $ git push origin --delete gh-pages
 $ git subtree push --prefix dist origin gh-pages
 ```
+
+[Git如何刪除版本庫中的一個提交?](https://segmentfault.com/q/1010000000115900)  
+```
+$ git reset --hard HEAD~1  
+$ git push --force
+```
